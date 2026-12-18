@@ -1,6 +1,6 @@
 # Hi, I'm Larissa Rodrigues 👋
 
-**Software Developer at Capgemini** · São Paulo, Brazil 🇧🇷
+**QA Engineer / SDET, now also building as a developer at Capgemini** · São Paulo, Brazil 🇧🇷
 
 I'm a developer with a QA background. I started my career in quality assurance, automating API tests in Java for a large banking project at Capgemini (Bradesco), and recently moved into development, where I now work across the frontend and the backend.
 
