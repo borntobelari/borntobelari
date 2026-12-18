@@ -2,7 +2,7 @@
 
 **QA Engineer / SDET, now also building as a developer at Capgemini** · São Paulo, Brazil 🇧🇷
 
-I'm a developer with a QA background. I started my career in quality assurance, automating API tests in Java for a large banking project at Capgemini (Bradesco), and recently moved into development, where I now work across the frontend and the backend.
+I've spent 9+ years in software quality at IBM, Accenture and now at Capgemini, mostly automating tests for large banking systems. Since August 2026 I've also been working as a developer (on the Bradesco project), across the backend (Java + Spring Boot) and the frontend (TypeScript).
 
 Coming from testing shapes how I build: I think about edge cases early, I write code that is easy to test, and I care about clean boundaries between business logic and infrastructure (hexagonal architecture is a favourite).
 
